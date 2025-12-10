@@ -51,7 +51,7 @@ class _LoginPageState extends State<LoginPage> {
   Widget build(BuildContext context) {
     final wide = MediaQuery.of(context).size.width > 700;
     return Scaffold(
-      appBar: AppBar(title: Text('Login')),
+      appBar: AppBar(title: Text('Login page')),
       body: Center(
         child: Container(
           width: wide ? 600 : double.infinity,
